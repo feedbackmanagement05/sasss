@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "RCR",
+    " I "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "R": { "item": "minecraft:redstone" },
+    "C": { "item": "minecraft:compass" },
+    "I": { "item": "minecraft:iron_ingot" }
+  },
+  "result": {
+    "item": "georift:seismic_scanner",
+    "count": 1
+  }
+}

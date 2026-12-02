@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "georift",
+  "version": "${version}",
+  "name": "Geo-Rift: Maden Avcıları",
+  "description": "Cevher Elementalleri, Sismik Tarayıcı, 3x3 Termal Matkap ve Gökyüzü Meteorları.",
+  "authors": [
+    "Yunus"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yunus.georift.GeoRiftMod"
+    ],
+    "client": [
+      "com.yunus.georift.GeoRiftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

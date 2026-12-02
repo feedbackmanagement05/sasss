@@ -1,0 +1,15 @@
+GEO-RIFT: MADEN AVCILARI (Minecraft 1.20.1 Fabric)
+==================================================
+Tum kodlar, 3D animasyonlu Cevher Elementali modeli, esya kaplamalari ve tarifler hazir!
+
+EN KOLAY DERLEME (.JAR ALMA) YONTEMI (Bilgisayara hicbir sey kurmadan):
+1. GitHub'da yeni ve bos bir depo (Repository) ac.
+2. Bu klasorun icindeki tum dosyalari (ozellikle .github klasoru dahil) o depoya yukle.
+3. GitHub'da ustteki "Actions" sekmesine tikla -> "Build Minecraft Mod JAR" isminin bitmesini bekle (2 dk).
+4. En altta cikan "GeoRift-1.20.1-Mod-JAR" dosyasini indir ve icindeki .jar dosyasini .minecraft/mods klasorune at!
+
+OYUN ICI OZELLIKLER:
+- Cevher Elementalleri: Gece ve karanlik magaralarda Demir, Altin ve Elmas Elementalleri dogar. Kesince kendi madenlerini dusurur.
+- Termal Plazma Matkabi (3x3): 3x3 alani tek seferde kazar ve cevherleri otomatik eritip kulce olarak envantere verir.
+- Sismik Maden Tarayici: Sag tiklayinca 18 blok etraftaki Elmas ve Antik Kalintilari duvar arkasindan parlayan isik sutunlariyla gosterir.
+- Gokyuzu Meteoru: Belirli araliklarla yakinlara meteor duser (Hemen test etmek icin oyunda /meteor yazabilirsin).
